@@ -1,0 +1,41 @@
+
+tableau / calendrier 
+	info
+Date de debut / date de fin
+Nom + prenom artiste
+mail de l'artiste 
+tel de l'artiste
+nombre d'oeuvre dans l'expo
+
+	Bouton/icones => fonctionnalités
+Ajouter expo (artiste compris)
+modifier expo
+supprimer expo
+ajouter oeuvre
+modifier / supprimer oeuvre
+revenir a la semaine/l'expo/date du moment
+
+------------------------------------------------------
+
+Formulaire expo => servira aussi a modifier expo
+	artiste
+Nom
+prenom
+addresse
+email
+tel
+ville
+date naissance
+biographie
+
+	Expo
+a voir comment on gere les jours/semaines
+Une description generale?
+
+------------------------------------------------------
+
+Formulaire ajouter oeuvre => seet aussi a modifier
+fichier
+numero/nom de la salle
+nom de l'oeuvre
+descrption de l'oeuvre
